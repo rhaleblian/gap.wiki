@@ -1,4 +1,4 @@
-diff --git system-apps/Terminal/TerminalView.m system-apps/Terminal/TerminalView.m
+```diff --git system-apps/Terminal/TerminalView.m system-apps/Terminal/TerminalView.m
 index bd9fa15..a8f5286 100644
 --- system-apps/Terminal/TerminalView.m
 +++ system-apps/Terminal/TerminalView.m
@@ -18,3 +18,4 @@ index bd9fa15..a8f5286 100644
  		if (r.origin.x<border_x)
  			DPSrectfill(cur,r.origin.x,r.origin.y,border_x-r.origin.x,r.size.height);
  		if (r.origin.y<border_y)
+```
